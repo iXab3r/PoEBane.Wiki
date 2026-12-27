@@ -1,5 +1,7 @@
 # PoEBane Wiki
 
+> **PoEBane is now RhoaMate and RhoaBot.** Website: [rhoa.bot](https://rhoa.bot/en). Current docs: [RhoaBot.Wiki](https://github.com/eyeauras/RhoaBot.Wiki).
+
 Reference docs for writing **PoEBane** automation scripts for *Path of Exile 2*.
 
 PoEBane scripts are TypeScript/JavaScript evaluated against the **live** game: you read
